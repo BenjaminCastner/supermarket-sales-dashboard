@@ -78,5 +78,3 @@ This page analyses customer segments and purchasing patterns to understand who t
 <img width="1918" height="1078" alt="Supermarket dashboard scrnshot1" src="https://github.com/user-attachments/assets/bf5ccc3f-33d1-49af-a7c3-1b0fa83187cd" />
 
 ---
-
-## Dashboard Preview
